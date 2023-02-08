@@ -7,7 +7,7 @@ Our scope of work is the following:
 2. Integrate those methodologies in a large range of popular existing open-source tools and develop new stand-alone tools.
 3. Work on improving open-source implementations like webservers, networking stacks,... to optimize those stacks for the metrics we develop.
 
-If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw).
+If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw). (If you have trouble accessing the Slack community using the link, please simply [file an issue](https://github.com/network-quality/community/issues) and we will gladly invite you personally!).
 
 # Projects
 
