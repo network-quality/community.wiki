@@ -13,7 +13,9 @@ If you are interested in joining the conversation, find us on Slack: [https://jo
 
 # Projects
 
-We are focusing on a number of different topics:
+We are focusing on a number of different topics. In particular we aim at improving existing open-source projects. Please see [here]() for a full list of the submitted open-source contributions by our group.
+
+The different topics we are working on is outlined below:
 
 ## Measurement methodology
 
