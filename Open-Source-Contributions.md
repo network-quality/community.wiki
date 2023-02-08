@@ -1,11 +1,3 @@
-# goresponsiveness
-
-Stand-alone implementation of "Responsiveness under working conditions" at https://github.com/network-quality/goresponsiveness.
-
-# server-side responsiveness configurations
-
-Stand-alone configuration files to enable "Responsiveness measurement endpoints" at https://github.com/network-quality/server.
-
 # go-lang
 
 **Major fixes**
@@ -25,3 +17,11 @@ Stand-alone configuration files to enable "Responsiveness measurement endpoints"
 
 **Minor fixes**
 [Expose setting some HTTP/2 tunables via sni.yaml](https://github.com/apache/trafficserver/pull/8818)
+
+# goresponsiveness
+
+Stand-alone implementation of "Responsiveness under working conditions" at https://github.com/network-quality/goresponsiveness.
+
+# Responsiveness servers
+
+Stand-alone configuration files to enable "Responsiveness measurement endpoints" at https://github.com/network-quality/server.
