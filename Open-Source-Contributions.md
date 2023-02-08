@@ -1,3 +1,11 @@
+# goresponsiveness
+
+Stand-alone implementation of "Responsiveness under working conditions" at https://github.com/network-quality/goresponsiveness.
+
+# server-side responsiveness configurations
+
+Stand-alone configuration files to enable "Responsiveness measurement endpoints" at https://github.com/network-quality/server.
+
 # go-lang
 
 **Major fixes**
