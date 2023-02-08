@@ -2,4 +2,11 @@
 
 This wiki is *the* space for coordinating the activity of the community of people interested in the network-quality project. 
 
-If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw).  
+Our mission is to improve the Internet's quality by working on measurement tools and methodologies that quantify the properties on the networks that matter most to the users. Currently, our focus is on [Responsiveness under working conditions](https://datatracker.ietf.org/doc/html/draft-ietf-ippm-responsiveness), but we are always open on finding new issues on the Internet.
+
+Our scope of work is the following:
+1. Design and develop measurement methodologies for the metrics that matter.
+2. Integrate those methodologies in a large range of popular existing open-source tools and develop new stand-alone tools.
+3. Work on improving open-source implementations like webservers, networking stacks,... to optimize those stacks for the metrics we develop.
+
+If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw).
