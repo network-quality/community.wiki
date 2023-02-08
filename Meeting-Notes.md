@@ -7,5 +7,20 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932.
 ### Next Meeting: February 8 2023, 8:30am
 
 **Agenda:**
+* Introductions
+  - Peter Heinzmann: Speedtest benchmarking for Swiss operators.
+  - Shotah: System's engineer at Eero. Worked with SamKnows.
+* Update to wiki/...
 * librespeed by Felix Gaudin
+  - Load-generation completed. Results look good.
+  - work on ping-requests on separate connections
+  - ping-requests on load-generating connections. Should check with Cloudflare,... on how they force on load-generating connections.
+  - test against default librespeed servers
 * OpenWRT by Will Hawkins
+  - manpage ready
+  - openwrt package now needs to get submitted to upstream.
+  - blocked on rev3 into goresponsivenss. rev3 not blocked on IETF-draft.
+  - Will to sub
+* Discuss draft-teigen-ippm-app-quality-metric-reqs by Bjorn Ivar Teigen
+  - Bob: Is it server-to-server? It is client-to-server and also trying to capture the different hops in-between
+  - Goal: RPM-community to provide feedback and discuss it. Draft is relevant for RPM to diagnose issues (step-by-step) to identify problem-points. Composable metrics allow to do this.
