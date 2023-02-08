@@ -1,5 +1,3 @@
-# The *Official* Network-Quality Wiki 
-
 This wiki is *the* space for coordinating the activity of the community of people interested in the network-quality project. 
 
 Our mission is to improve the Internet's quality by working on measurement tools and methodologies that quantify the properties on the networks that matter most to the users. Currently, our focus is on [Responsiveness under working conditions](https://datatracker.ietf.org/doc/html/draft-ietf-ippm-responsiveness), but we are always open on finding new issues on the Internet.
