@@ -1,4 +1,4 @@
-## The *Official* Network-Quality Wiki 
+# The *Official* Network-Quality Wiki 
 
 This wiki is *the* space for coordinating the activity of the community of people interested in the network-quality project. 
 
@@ -17,14 +17,25 @@ We are focusing on a number of different topics:
 
 ## Measurement methodology
 
+We work on improving and developing measurement methodologies:
+* Responsiveness under working conditions
+
 ## Measurement tools
 
+A set of tools that implement the above methodologies
+
 ### Stand-alone
+* goresponsiveness
 ### Existing open-source tools
+* librespeed
+* iperf2
 
 ## Networking stacks
+We work on improving existing networking stacks.
 
 ### Webservers
+* go-lang
+* httpd
 
 ### Transport-layer
 
