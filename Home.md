@@ -11,6 +11,25 @@ Our scope of work is the following:
 
 If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw).
 
-## Open-source Licensing
+# Projects
+
+We are focusing on a number of different topics:
+
+## Measurement methodology
+
+## Measurement tools
+
+### Stand-alone
+### Existing open-source tools
+
+## Networking stacks
+
+### Webservers
+
+### Transport-layer
+
+### Routing/Forwarding
+
+# Open-source Licensing
 
 We are a group of people that are enthusiastic about this topic and thus consider this as an open community with no strict intellectual property restrictions or bindings. The licenses in the open-source projects (in case of stand-alone projects) are the ones chosen by the creator of the project. Thus, any contribution to those projects are under the license of this project.
