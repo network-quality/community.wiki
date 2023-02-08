@@ -5,6 +5,7 @@
 * [x/net/http2: Fix Silly Window Syndrome in Server](https://go-review.googlesource.com/c/net/+/426414) - Will Hawkins (University of Cincinnati)
 
 **Minor fixes**
+
 * [sync/atomic: clarify that 8-byte alignment of variables is due to escape](https://go-review.googlesource.com/c/go/+/410102) - Will Hawkins (University of Cincinnati)
 * [unix: add support for TCP_CONNECTION_INFO on macOS](https://go-review.googlesource.com/c/sys/+/411734) - Will Hawkins (University of Cincinnati)
 * [net/http, crypto/tls: centralize mgmt of TLS trace events](https://go-review.googlesource.com/c/go/+/403077) - Will Hawkins (University of Cincinnati)
@@ -12,11 +13,13 @@
 # Apache Traffic Server
 
 **Improving Responsiveness**
+
 * [Add http2.default_buffer_water_mark config to tune latency](https://github.com/apache/trafficserver/pull/8747) - Randall Meyer (Apple)
 * [Add support for TCP_NOTSENT_LOWAT sockopt](https://github.com/apache/trafficserver/pull/8354) - Randall Meyer (Apple)
 
 **Minor fixes**
-[Expose setting some HTTP/2 tunables via sni.yaml](https://github.com/apache/trafficserver/pull/8818)
+
+* [Expose setting some HTTP/2 tunables via sni.yaml](https://github.com/apache/trafficserver/pull/8818)
 
 # goresponsiveness
 
