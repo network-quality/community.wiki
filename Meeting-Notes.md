@@ -6,10 +6,36 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
 ### Next Meeting: February 14 2023, 8:30am
 
-* librespeed
-* OpenWRT
 * iperf2 release candidate
+  - bounce-back feature added (X every interval)
+    - latency measuring probes are on separate connections
+  - Tim reported issues with bounceback reporting 0 RPS (on CentOS 7)
+  - also issue around compiling on macOS with a missing header file
+  - one-way latency: Already exists in iperf2
+  - may list iperf2-info at https://github.com/network-quality/community/wiki/Open-Source-Contributions
 * draft-teigen-ippm-app-quality-metric-reqs
+  - Bob: Composability may be a challenge. Within forwarding plane there can be many logic paths.
+  - Bjorn: If you are not measuring everything that is happening, composability is lost.
+  - Goal of the draft is to have a metric that is well-suited to monitor network that has "real" traffic.
+  - mechanism is missing - will be added
+  - New version will come before Yokohama. Comments are welcome.
+* librespeed
+  - No updates.
+* goresponsiveness
+  - Merged rev3 into main.
+  - Adding traceroute option.
+    - Goal:
+      - IP-traceroute to find intermediate IP-addresses.
+      - Based on IP-address resolve RPM endpoints (if existing).
+      - Then, connect to .well-known to measure.
+      - test_endpoint from json will allow to know whether or not we are actually hitting the traceroute'd IP-address.
+* OpenWRT
+  - Fighting openwrt build weirdness for goresponsiveness
+  - attempted iperf2.1.9 openwrt package. Same header-file issue as Tim. @Bob to check on this.
+  - Next openwrt package will be responsiveness server-side.
+* William update on students
+  - building crowd-sourced repository for RPM measurements.
+  - similar to "downdetector", where people can report their RPM at a specific point-in-time
 
 ### February 8 2023, 8:30am
 
