@@ -4,7 +4,15 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
-### Next Meeting: February 14 2023, 8:30am
+### Next Meeting: February 22 2023, 8:30am
+
+* librespeed
+* OpenWRT
+* iperf2
+* goresponsiveness
+
+
+### February 14 2023, 8:30am
 
 * iperf2 release candidate
   - bounce-back feature added (X every interval)
