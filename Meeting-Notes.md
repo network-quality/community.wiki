@@ -6,11 +6,27 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
 ### Next Meeting: February 22 2023, 8:30am
 
-* librespeed
-* OpenWRT
 * iperf2
+  - 2.1.9 rc. Working load, responsiveness with bounce-back.
+  - WFA (WiFi Alliance)
+  - iperf 2.1.9 will be in perfSonar
+  - measuring on load-generating connections works only with the sync'ed clocks to get one-way latency. Clock-sync is assumed to be micro-seconds granularity.
+  - @Bob to give links for https://github.com/network-quality/community/wiki/Open-Source-Contributions.
+  - @Bob to document responsiveness/latency/... measuring features in a subpage of https://github.com/network-quality/community/wiki.
+* librespeed
+  - Hosted now at https://speedtest.rysingan.dev
+  - Using wildcard URL to force a new TCP connection.
+  - Need to finish visualization
+* Felix Gaudin
+  - Developing another tool to measure networks (including latency), using QUIC.
+* OpenWRT
+  - Packages for iperf ready. @Bob to check if packages can be hosted on SF.
+  - Packages for goresponsiveness awaiting Randall's patches. Once done, will be hosted on github.
 * goresponsiveness
-
+  - Randall's changes about to get merged. (https://github.com/network-quality/goresponsiveness/pull/44)
+  - MS Windows implementation of "extended stats" is buggy.
+* golang
+  - https://go-review.googlesource.com/c/go/+/458395 - support streaming POST in WASM, will allow to stream uploads using WASM-generated code.
 
 ### February 14 2023, 8:30am
 
