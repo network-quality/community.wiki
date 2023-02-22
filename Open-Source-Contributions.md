@@ -1,5 +1,8 @@
 # go-lang
 
+**Features**
+* [net/http: support streaming POST content in wasm](https://go-review.googlesource.com/c/go/+/458395) - Will Hawkins (University of Cincinnati)
+
 **Major fixes**
 
 * [x/net/http2: Fix Silly Window Syndrome in Server](https://go-review.googlesource.com/c/net/+/426414) - Will Hawkins (University of Cincinnati)
