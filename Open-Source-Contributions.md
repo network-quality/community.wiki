@@ -1,6 +1,7 @@
 # go-lang
 
 **Features**
+* [unix: Use extended tcp_info on Linux](https://go-review.googlesource.com/c/sys/+/471275) - Will Hawkins (University of Cincinnati)
 * [net/http: support streaming POST content in wasm](https://go-review.googlesource.com/c/go/+/458395) - Will Hawkins (University of Cincinnati)
 
 **Major fixes**
