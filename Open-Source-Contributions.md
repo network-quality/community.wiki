@@ -13,6 +13,7 @@
 * [sync/atomic: clarify that 8-byte alignment of variables is due to escape](https://go-review.googlesource.com/c/go/+/410102) - Will Hawkins (University of Cincinnati)
 * [unix: add support for TCP_CONNECTION_INFO on macOS](https://go-review.googlesource.com/c/sys/+/411734) - Will Hawkins (University of Cincinnati)
 * [net/http, crypto/tls: centralize mgmt of TLS trace events](https://go-review.googlesource.com/c/go/+/403077) - Will Hawkins (University of Cincinnati)
+* [unix: define extended TCPInfo on Linux](https://go.googlesource.com/sys/+/6f250766ac09a3fb1fff425169aa045caa4bbbf1) - Will Hawkins (University of Cincinnati)
 
 # Apache Traffic Server
 
