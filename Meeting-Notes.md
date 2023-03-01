@@ -4,14 +4,48 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
-### Next Meeting: March 1 2023, 8:30am
+### Next Meeting: March 8 2023, 8:30am
+
+* iperf2
+  - Bob to present slide-deck (if we agree)
+* OpenWRT
+  - Bob to check on package hosting on SF.
+
+### March 1 2023, 8:30am
 
 * iperf2
   - status of wiki documentation
+    - slide-deck with documentation within a week
+    - can create documentation based on the slidedeck
+    - We *could* reach out to Rich Brown to see if he is interested in putting text around the slide-deck.
 * librespeed update
+  - No update.
+* Felix on new implementation
+  - Tool for measuring QUIC connection (picoquic)
+  - Several QUIC connections, measuring responsiveness, loss, ... comparing Congestion control algorithms.
+  - Estimating bandwidth and then run a test at a fraction of the bandwidth, by limiting at the congestion control layer.
+    - first run to estimate full capacity
+    - second run, but limiting tput at the cc layer
+      - latency is very low when goodput is less than capacity
+      - latency is very high when goodput is more than the capacity
+  - Using qlog to extract information from the QUIC layer.
+  - next goal is to compare QUIC with TCP
 * OpenWRT
-  - status on package hosting
+  - status on package hosting - Bob to check for next meeting
 * goresponsiveness
+  - Extracting window-size parameters from the extended stats (https://go-review.googlesource.com/c/sys/+/471275)
+    - stats are sampled at the end and at each timing interval - output goes to log-file in extended logging
+* draft-ietf-ippm-responsiveness (Christoph)
+  - Define how many load-generating connections to chose to probe on.
+  - stabilizer code in goresponsiveness is the current rev3
+  - Number-of-probes issue:
+    - in librespeed had to increase interval to 500ms because otherwise there were too many probes and made the browser unresponsiveness
+    - Make probing interval and # of probes adaptive.
+      - Can we make the probing interval such that probes take no more than X% of the capacity.
+* servers (Randall)
+  - updating field-names, go implementation code-reorg (can now auto-create a self-signed cert)
+  - should eventually move go-implementation to a separate git repository
+  - Randall to document on the wiki (https://github.com/network-quality/community/wiki)
 
 ### February 22 2023, 8:30am
 
