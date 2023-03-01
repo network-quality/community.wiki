@@ -4,7 +4,7 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
-### Next Meeting: Februar 28 2023, 8:30am
+### Next Meeting: March 1 2023, 8:30am
 
 * iperf2
   - status of wiki documentation
