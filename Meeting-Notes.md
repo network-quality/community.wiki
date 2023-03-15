@@ -4,10 +4,24 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
-### Next Meeting: March 8 2023, 8:30am
+### Next Meeting:
+
+* OpenWRT
+  - Bob to check on SF hosting
+
+### March 15 2023, 8:30am
 
 * iperf2
   - Bob to present slide-deck (if we agree)
+  - status of wiki documentation
+* draft-IETF-responsiveness
+  - trimmed mean: Single-ended
+* ns-3 idea 
+  - ns-3 DCE go support to allow running responsiveness over go in ns-3
+* librespeed update 
+  - Implementation almost ready to be sent out as a pull-request
+* Felix update on new implementation
+  - ongoing
 * OpenWRT
   - Bob to check on package hosting on SF.
 
