@@ -6,12 +6,21 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
 ### Next Meeting:
 
+### March 29 2023, 8:30am
+
 * iperf2
   - Documentation status Bob
 * OpenWRT
   - Bob to check on SF hosting
 * networkQuality human output explanations (question from Bob)
-* Other items (librespeed, picoquic, goresponsiveness,...)
+  - Need for breaking out the numbers in different categories so that the result maps better to an actionable result.
+* librespeed - updated to latest draft
+  - PR to be sent out soonish
+* How to get propagation delay to better understand its contribution to responsiveness
+  - Question is how we could actually measure the "distance". Geographic and hop-count are both only very rough approximations that are both totally wrong.
+* Standard deviation discussion:
+  - We should find a way to "learn" the standard deviation of the link so as to provide this as output of an "extended" test.
+
 
 ### March 15 2023, 8:30am
 
