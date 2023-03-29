@@ -6,9 +6,12 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932.
 
 ### Next Meeting:
 
+* iperf2
+  - Documentation status Bob
 * OpenWRT
   - Bob to check on SF hosting
 * networkQuality human output explanations (question from Bob)
+* Other items (librespeed, picoquic, goresponsiveness,...)
 
 ### March 15 2023, 8:30am
 
