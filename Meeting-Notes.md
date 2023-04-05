@@ -2,9 +2,21 @@ Our weekly meeting happens on Wednesdays, 8:30am (Pacific Time).
 
 Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google.com/calendar/ical/8501b21c2e1f21fee7f441289b0217f6974c9047496427f66ae1692fa3b59bfc%40group.calendar.google.com/private-dd8c3ba31928d0e1482884748c828b7c/basic.ics).
 
-We host our meetings on Zoom at https://zoom.us/j/93376746932.
+We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
 ### Next Meeting:
+
+* caddyserver (Will)
+* iperf2 Documentation (Bob)
+* OpenWRT Package hosting on SF (Bob)
+
+### April 5 2023, 8:30am
+
+* https://libra.obs.cr
+  - Should run behind https://caddyserver.com
+* go-runtime panic when using IOCTL to get TCP-stats on Windows
+  - Fix at: https://go-review.googlesource.com/c/go/+/482495
+  - Description at: https://github.com/hawkinsw/windowpane/blob/main/description.md
 
 ### March 29 2023, 8:30am
 
