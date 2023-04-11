@@ -14,6 +14,7 @@
 * [unix: add support for TCP_CONNECTION_INFO on macOS](https://go-review.googlesource.com/c/sys/+/411734) - Will Hawkins (University of Cincinnati)
 * [net/http, crypto/tls: centralize mgmt of TLS trace events](https://go-review.googlesource.com/c/go/+/403077) - Will Hawkins (University of Cincinnati)
 * [unix: define extended TCPInfo on Linux](https://go.googlesource.com/sys/+/6f250766ac09a3fb1fff425169aa045caa4bbbf1) - Will Hawkins (University of Cincinnati)
+* [runtime: filter i/o async entries using completion key on windows](https://go-review.googlesource.com/c/go/+/482495) - Will Hawkins (University of Cincinnati)
 
 # Apache Traffic Server
 
