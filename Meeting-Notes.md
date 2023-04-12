@@ -6,9 +6,25 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 
 ### Next Meeting:
 
-* caddyserver (Will)
 * iperf2 Documentation (Bob)
 * OpenWRT Package hosting on SF (Bob)
+
+### Next Meeting:
+
+* librespeed
+  - Good data coming in. Almost ready to send out the Pull-Request.
+* goresponsiveness
+  - Patch accepted https://github.com/golang/go/commit/7830180dcd13c028a1619f41bed0ac5e10a720e7
+* draft-ietf-ippm-responsiveness
+  - CPU-saturation problem
+    - Ben: Run responsiveness probes all the time. Don't wait for capacity saturation. (Samknows itself does not really run into CPU-issues because the hardware is being tested before shipping).
+      - Meaning: As we continuously probe for responsiveness, we don't have the phase-shift between capacity-probing and responsiveness-probing.
+    - Will: Now has a 10Gig ethernet port :)
+    - Stuart: If the device cannot keep up with the network's abilities, we should try to show this to the user ("this result is not reliable")
+      - Ben: Could we find out what the expected rate is? E.g., compare HTTP vs HTTPS.
+      - Christoph: We could check for "congestion-signals" and expose a "warning" that says that you may be limited by CPU...
+      - Bob: Could do loopback for some kind of "upper-bound". Christoph: Loopback code-path can be significantly different than going out on the network.
+* caddyserver (Christoph to add to list of projects to investigate)
 
 ### April 5 2023, 8:30am
 
