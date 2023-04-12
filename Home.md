@@ -37,6 +37,7 @@ We work on improving existing networking stacks.
 * go-lang
 * httpd
 * Apache Traffic Server
+* caddyserver (to investigate)
 
 ### Transport-layer
 
