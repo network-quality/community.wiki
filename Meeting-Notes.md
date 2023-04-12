@@ -9,7 +9,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 * iperf2 Documentation (Bob)
 * OpenWRT Package hosting on SF (Bob)
 
-### Next Meeting:
+### April 12 2023, 8:30am
 
 * librespeed
   - Good data coming in. Almost ready to send out the Pull-Request.
