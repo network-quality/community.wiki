@@ -4,10 +4,17 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
+### Next next meeting:
+
+* (tentative) Cloudflare's announcement
+
 ### Next Meeting:
 
-* iperf2 Documentation (Bob)
-* OpenWRT Package hosting on SF (Bob)
+* librespeed
+* goresponsiveness
+* OpenWRT Package hosting on SF
+* (tentative) Discussion on draft-ietf-ippm-responsiveness (https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78) * (tentative) Comparing networkQuality vs goresponsiveness vs flent
+
 
 ### April 12 2023, 8:30am
 
