@@ -4,7 +4,7 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
-### Next next meeting:
+### Next meeting:
 
 * Cloudflare's announcement
 * draft-ietf: Consistent json output
@@ -12,7 +12,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 * Add packages to goresponsiveness.
 * Where can we host iperf2-packages on github ?
 
-### Next Meeting:
+### April 19 2023, 8:30am
 
 * librespeed
   - Pull-request: Ready to be sent out. Out on Thursday.
@@ -24,7 +24,6 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
   - L4S: When go is running on QUIC, can we enable "L4S" on QUIC connections?
 * draft-ietf-ippm-responsiveness: https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78
   - Pushed out to two weeks from now.
-
 
 ### April 12 2023, 8:30am
 
