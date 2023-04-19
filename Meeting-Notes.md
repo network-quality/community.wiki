@@ -6,16 +6,25 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 
 ### Next next meeting:
 
-* (tentative) Cloudflare's announcement
+* Cloudflare's announcement
+* draft-ietf: Consistent json output
+* github.com/server: Pull out go-based server into separate repository.
+* Add packages to goresponsiveness.
+* Where can we host iperf2-packages on github ?
 
 ### Next Meeting:
 
 * librespeed
+  - Pull-request: Ready to be sent out. Out on Thursday.
 * goresponsiveness
-* OpenWRT Package hosting on SF
-* (tentative) Discussion on draft-ietf-ippm-responsiveness (https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78) 
-* (tentative) Comparing networkQuality vs goresponsiveness vs flent
-* draft-ietf-ippm-responsiveness - Quick recap of latest version
+  - Probing on load-generating connection may happen before the load-gen connection is actually ready to multiplex. Fix is ready.
+  - Minor formatting issue is being fixed.
+  - Next step: Make sure we are fully aligned with the spec.
+  - Next step: Odd upload numbers.
+  - L4S: When go is running on QUIC, can we enable "L4S" on QUIC connections?
+* draft-ietf-ippm-responsiveness: https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78
+  - Pushed out to two weeks from now.
+
 
 ### April 12 2023, 8:30am
 
