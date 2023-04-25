@@ -4,6 +4,12 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
+### Next next meeting
+
+* draft-ietf-ippm-responsiveness: https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78 @Sebastian
+* goresponsiveness vs networkQuality vs Flent @Sebastian
+* Cloudflare's announcement (https://blog.cloudflare.com/aim-database-for-internet-quality/ & https://github.com/cloudflare/speedtest) @David
+
 ### Next meeting:
 
 * Cloudflare's announcement
