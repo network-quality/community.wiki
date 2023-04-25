@@ -10,7 +10,6 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 * draft-ietf: Consistent json output
 * github.com/server: Pull out go-based server into separate repository.
 * Add packages to goresponsiveness.
-* Where can we host iperf2-packages on github ?
 
 ### April 19 2023, 8:30am
 
