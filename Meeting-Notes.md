@@ -4,18 +4,53 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
+### Next next next meeting
+
+* Felix on QUIC
+
 ### Next next meeting
 
 * draft-ietf-ippm-responsiveness: https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78 @Sebastian
+  - Consistent json output
+  - implementation hurdles Christoph
 * goresponsiveness vs networkQuality vs Flent @Sebastian
 * Cloudflare's announcement (https://blog.cloudflare.com/aim-database-for-internet-quality/ & https://github.com/cloudflare/speedtest) @David
+  - speed.cloudflare's use of HTTP/1.1 vs HTTP/2
+* librespeed maintainership
+* github.com/server (Randall status update)
+* package-hosting for goresponsiveness.
+* Bulk-option
+  - continue discussion
+* draft-ietf-ippm-responsiveness: Give overview of current algorithm
 
 ### Next meeting:
 
-* Cloudflare's announcement
-* draft-ietf: Consistent json output
+* Introductions
+  - Brennen Smith, VP Tech at Ookla
+  - Adam - Manager at Apple, monitoring & deploiment tools at Apple
+* librespeed
+  - PR is out on github!
+  - librespeed maintainer wants to transition maintership to us. Will and Felix could co-maintain.
+  - librespeed has 1 server supporting QUIC
+* Felix:
+  - analysis on QUIC
+  - Bob: To what extend is QUIC important?
+    - Brennen: QUIC has a huge deployment. One nice part of QUIC is that it is very easily changeable to network conditions.
+    - Interop is a challenge. Quiche (Cloudflare) is the most popular.
+    - QUIC low-latency flag ?
+      - low latency should be the default. Bulk the opt-in option.
+      - @christoph : Check if Cloudflare's NQ end-point supports QUIC ???
+  - Brennen: speed.cloudflare is HTTP/1.1 only. Issue is streams vs connections.
+  - Felix: To handle the multiplexing, a solution is to use multiple hostnames to avoid coalescing in a single H2 connection.
 * github.com/server: Pull out go-based server into separate repository.
-* Add packages to goresponsiveness.
+  - Randall's on it
+* Bulk-option
+  - Could be an indicator to L2 to max out aggregation
+    - indicate to L2 "More is coming and wait for it"
+    - WiFi aggregation is more than 128KB
+    - Brennen: How would the "bulk-option" on one socket affect the low-latency connection?
+      - Do the same as L4S: low-latency queue and "classic/bulk"-queue
+  - Aggregate "options" to group a bunch of settings to optimize for "service-class". Bulk sets CC, L4Soff, ... Low-latency sets TCP_NOTSENT_LOWAT, CC, L4Son,...
 
 ### April 19 2023, 8:30am
 
