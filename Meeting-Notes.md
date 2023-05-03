@@ -6,7 +6,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 
 ### Next next meeting
 
-* Felix on QUIC
+* Felix : https://uclouvain-my.sharepoint.com/:x:/g/personal/felix_gaudin_student_uclouvain_be/ESjV9myFHyJMuSUVfg6uKVgBj2uajQFoaru7CTRevWEB1Q?e=zIphUq
 * goresponsiveness vs networkQuality vs Flent @Sebastian
 * librespeed status
 * package-hosting for goresponsiveness
