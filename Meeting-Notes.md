@@ -4,26 +4,31 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
-### Next next next meeting
-
-* Felix on QUIC
-
 ### Next next meeting
 
-* draft-ietf-ippm-responsiveness: https://github.com/network-quality/draft-ietf-ippm-responsiveness/issues/78 @Sebastian
-  - Consistent json output
-  - implementation hurdles Christoph
+* Felix on QUIC
 * goresponsiveness vs networkQuality vs Flent @Sebastian
-* Cloudflare's announcement (https://blog.cloudflare.com/aim-database-for-internet-quality/ & https://github.com/cloudflare/speedtest) @David
-  - speed.cloudflare's use of HTTP/1.1 vs HTTP/2
-* librespeed maintainership
-* github.com/server (Randall status update)
-* package-hosting for goresponsiveness.
-* Bulk-option
-  - continue discussion
-* draft-ietf-ippm-responsiveness: Give overview of current algorithm
+* librespeed status
+* package-hosting for goresponsiveness
+* Socket-options - Bob McMahon
+  - Create list of socket-options to apply to optimize for bulk-transfer vs optimizing for latency
+* Give overview of current algorithm
+  - Christoph : Schedule 30min for RPM, 30min for Ookla, 30min for Sam, 30min for Bjorn,...
+  - Christoph : Link slides on the github wiki.
 
-### Next meeting:
+
+### Next meeting
+
+* Cloudflare's announcement (https://blog.cloudflare.com/aim-database-for-internet-quality/ & https://github.com/cloudflare/speedtest) @David
+* draft-ietf-ippm-responsiveness:
+  - Consistent json output
+    - Robin Marx: Experience with doing json output for QUIC
+* librespeed maintainership
+  - Will is becoming the maintainer. Reached out to current maintainer.
+* github.com/network-quality/goserver
+* package-hosting for goresponsiveness
+
+### April 26th, 8:30:
 
 * Introductions
   - Brennen Smith, VP Tech at Ookla
