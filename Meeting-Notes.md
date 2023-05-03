@@ -17,7 +17,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
   - Christoph : Link slides on the github wiki.
 
 
-### Next meeting
+### May 3 2023, 8:30
 
 * Cloudflare's announcement (https://blog.cloudflare.com/aim-database-for-internet-quality/ & https://github.com/cloudflare/speedtest) @David
 * draft-ietf-ippm-responsiveness:
@@ -28,7 +28,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 * github.com/network-quality/goserver
 * package-hosting for goresponsiveness
 
-### April 26th, 8:30:
+### April 26 2023, 8:30:
 
 * Introductions
   - Brennen Smith, VP Tech at Ookla
