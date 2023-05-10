@@ -4,14 +4,24 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
-### Next next meeting
+### May 10 2023, 8:30
 
 * Felix : https://uclouvain-my.sharepoint.com/:x:/g/personal/felix_gaudin_student_uclouvain_be/ESjV9myFHyJMuSUVfg6uKVgBj2uajQFoaru7CTRevWEB1Q?e=zIphUq
+  - nperf: Will will try to reach out to them.
+  - breitbandmessung: Sebastian will provide contacts.
+  - openspeedtest: Open-source. We could try to integrate RPM.
+  - Christoph & Randall: Add iOS apps into spreadsheet.
 * goresponsiveness vs networkQuality vs Flent @Sebastian
+* draft-ietf Issue #78
+  - Issue closed
 * librespeed status
+  - Will is almost official maintainer.
 * package-hosting for goresponsiveness
+  - Exposing more statistics and using data-structure to maintain historical data on the system.
 * Socket-options - Bob McMahon
   - Create list of socket-options to apply to optimize for bulk-transfer vs optimizing for latency
+    - QUICK-ACK (?), NODELAY, NOTSENT_LOWAT for low-latency
+
 * Give overview of current algorithm
   - Christoph : Schedule 30min for RPM, 30min for Ookla, 30min for Sam, 30min for Bjorn,...
   - Christoph : Link slides on the github wiki.
