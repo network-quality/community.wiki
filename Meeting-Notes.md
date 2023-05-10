@@ -4,6 +4,11 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
+### Next Meeting
+
+* Bob on OWD measurement track.
+  - Issues, possible solutions, next steps.
+
 ### May 10 2023, 8:30
 
 * Felix : https://uclouvain-my.sharepoint.com/:x:/g/personal/felix_gaudin_student_uclouvain_be/ESjV9myFHyJMuSUVfg6uKVgBj2uajQFoaru7CTRevWEB1Q?e=zIphUq
