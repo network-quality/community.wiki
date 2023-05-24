@@ -4,10 +4,9 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
-### Next Meeting
+### Next next meeting (May 31st)
 
-* Bob on OWD measurement track.
-  - Issues, possible solutions, next steps.
+* SamKnows on their Responsiveness measurement technique
 
 ### May 10 2023, 8:30
 
