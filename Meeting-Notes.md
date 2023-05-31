@@ -6,7 +6,7 @@ We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW
 
 ### Next next meeting (May 31st)
 
-* SamKnows on their Responsiveness measurement technique
+Ben Janoff (SamKnows) on their Responsiveness measurementtechnique.
 
 ### May 10 2023, 8:30
 
