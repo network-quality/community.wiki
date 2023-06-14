@@ -10,6 +10,6 @@ We are working quickly to establish a code of conduct for all members who partic
 3. Go: [link](https://go.dev/conduct)
 4. IETF: [link](https://www.ietf.org/about/administration/policies-procedures/code-of-conduct/)
 5. W3C: [link](https://www.w3.org/Consortium/cepc/)
-6. `#include<C++>`: [link](https://www.includecpp.org/code-of-conduct/)
+6. Contributor Covenant: [link](https://www.contributor-covenant.org)
 
 Please feel free to contribute with other examples.
