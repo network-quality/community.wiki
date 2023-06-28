@@ -4,7 +4,24 @@ Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google
 
 We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
 
-### Next next meeting (May 31st)
+### (Next meeting) July 5, 2023, 8:30am PT
+
+### June 28 2023, 8:30am PT
+* A very interesting discussion around a [blog post](https://domos.ai/blog/apple-disrupts-your-video-conferences-with-airplay-and-sidecar) from Domos
+* A great follow-up to our on-Slack discussion about Comcast's deployment of L4S (as announced at their [corporate](https://corporate.comcast.com/stories/comcast-kicks-off-industrys-first-low-latency-docsis-field-trials) website).
+- We would like to work together with others who are doing work with L4S.
+  - Related information:
+    - https://www.cablelabs.com/blog/cablelabs-releases-docsis-simulation-model
+    - https://datatracker.ietf.org/doc/draft-briscoe-docsis-q-protection/
+    - https://mailarchive.ietf.org/arch/msg/l4s-discuss/tjYmwvF1lDNNzBiytfebCTlvrxs/
+* A great presentation from Felix about validation of LibreSpeed (using Quic)
+- Slides are available here.
+- It looks like LibreSpeed does a very good job measuring the bandwidth in the download case
+- There are some questions about how it measures upload connections (especially with high-RTT connections)
+- We are going to get some additional information from Felix. 
+* Will and Bjorn are going to work together to debug the Go Responsiveness implementation
+
+### May 31st
 
 Ben Janoff (SamKnows) on their Responsiveness measurementtechnique.
 
