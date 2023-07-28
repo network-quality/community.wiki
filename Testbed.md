@@ -10,4 +10,4 @@ The devices are both running a custom Linux kernel (version 5.15.72-v8) with sup
 
 ### Accessibility
 
-All resources are accessible to members of the community. Contact the testbed maintainers on our group's Slack in the `#testbed` channel for details.
+All resources are accessible to members of the community. Contact the testbed maintainers on our group's [Slack](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw) in the `#testbed` channel for details.
