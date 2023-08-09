@@ -46,3 +46,7 @@ We work on improving existing networking stacks.
 # Open-source Licensing
 
 We are a group of people that are enthusiastic about this topic and thus consider this as an open community with no strict intellectual property restrictions or bindings. The licenses in the open-source projects (in case of stand-alone projects) are the ones chosen by the creator of the project. Thus, any contribution to those projects are under the license of this project.
+
+# Outreach
+
+We are working on creating a one-page "marketing" document to raise awareness about latency's deleterious impact on the usability of network connections. Please help us brainstorm [here](https://github.com/network-quality/community/wiki/One-Pager).
