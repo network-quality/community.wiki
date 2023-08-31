@@ -9,6 +9,10 @@ Our scope of work is the following:
 
 If you are interested in joining the conversation, find us on Slack: [https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw](https://join.slack.com/t/teamrpm/shared_invite/zt-1nt7d2yj8-bPnO8d3xwjkA7pbYRGq_Lw). (If you have trouble accessing the Slack community using the link, please simply [file an issue](https://github.com/network-quality/community/issues) and we will gladly invite you personally!).
 
+We also have _open_, weekly meetings to discuss our work and generally synchronize our efforts. We would love to have you join us. You can add a reminder to your calendar by using the XXXX file. The link for the Zoom meeting is in the XXXX file and reproduced here for easy of reference:
+
+[https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09](https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09)
+
 # Projects
 
 We are focusing on a number of different topics. In particular we aim at improving existing open-source projects. Please see [here](https://github.com/network-quality/community/wiki/Open-Source-Contributions) for a full list of the submitted open-source contributions by our group.
