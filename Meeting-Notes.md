@@ -1,10 +1,11 @@
-Our weekly meeting happens on Wednesdays, 8:30am (Pacific Time).
+Our weekly meeting happens on Thursdays, 11:30am (Eastern Time).
 
-Subscribe to our Google Calendar to be up-to-date [here](https://calendar.google.com/calendar/ical/8501b21c2e1f21fee7f441289b0217f6974c9047496427f66ae1692fa3b59bfc%40group.calendar.google.com/private-dd8c3ba31928d0e1482884748c828b7c/basic.ics).
+We would love to have you join us. You can add a reminder to your calendar by using the [Weekly Network Quality Community Meeting](https://raw.githubusercontent.com/network-quality/community/main/weekly-network-quality-community-meeting.ics) Internet Calendaring and Scheduling Core Object Specification (ICS) file. The link for the Zoom meeting is in the ICS file and reproduced here for ease of reference:
 
-We host our meetings on Zoom at https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09.
+[https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09](https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09)
 
-### (Next meeting) July 5, 2023, 8:30am PT
+
+### (Next meeting) August 31, 11:30am EST
 
 ### June 28 2023, 8:30am PT
 * A very interesting discussion around a [blog post](https://domos.ai/blog/apple-disrupts-your-video-conferences-with-airplay-and-sidecar) from Domos
