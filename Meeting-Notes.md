@@ -5,7 +5,8 @@ We would love to have you join us. You can add a reminder to your calendar by us
 [https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09](https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09)
 
 
-### (Next meeting) August 31, 11:30am EST
+### (Next meeting) September 14, 11:30am EDT
+* We are looking forward to an extra special guest: Dr. John Ousterhout (yes [_that_](https://wiki.tcl-lang.org/page/John+Ousterhout) John Ousterhout) will join us to talk about the [Homa](https://homa-transport.atlassian.net/wiki/spaces/HOMA/overview) transport protocol and his experience implementing it in the Linux Kernel. We are very thankful to have him join us and look forward to an incredible discussion. 
 
 ### June 28 2023, 8:30am PT
 * A very interesting discussion around a [blog post](https://domos.ai/blog/apple-disrupts-your-video-conferences-with-airplay-and-sidecar) from Domos
