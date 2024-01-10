@@ -1,9 +1,10 @@
-Our weekly meeting happens on Thursdays, 11:30am (Eastern Time).
+Our weekly meeting happens on Wednesdays, 11:00am (Eastern Time).
 
 We would love to have you join us. You can add a reminder to your calendar by using the [Weekly Network Quality Community Meeting](https://raw.githubusercontent.com/network-quality/community/main/weekly-network-quality-community-meeting.ics) Internet Calendaring and Scheduling Core Object Specification (ICS) file. The link for the Zoom meeting is in the ICS file and reproduced here for ease of reference:
 
 [https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09](https://zoom.us/j/93376746932?pwd=d0ozK0kzWUxzYW01YmZSYWtPYWRVUT09)
 
+**As of 2024, all meeting notes are on hackmd**: [https://hackmd.io/@hawkinsw/rpm-community-meeting-notes/edit](https://hackmd.io/@hawkinsw/rpm-community-meeting-notes/edit)
 
 ### (Next meeting) September 14, 11:30am EDT
 * We are looking forward to an extra special guest: Dr. John Ousterhout (yes [_that_](https://wiki.tcl-lang.org/page/John+Ousterhout) John Ousterhout) will join us to talk about the [Homa](https://homa-transport.atlassian.net/wiki/spaces/HOMA/overview) transport protocol and his experience implementing it in the Linux Kernel. We are very thankful to have him join us and look forward to an incredible discussion. 
