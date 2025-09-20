@@ -35,3 +35,5 @@ _Include ideas here._
 ## Format
 
 _Include ideas here._
+
+1. As a member of the Bufferbloat team, I have thought deeply about how to talk about Bufferbloat. I don't have a presentation at hand, but I have spent a lot of time collecting _mis_perceptions of the problem. They're published at [Bufferbloat FAQs](https://www.bufferbloat.net/projects/bloat/wiki/Bufferbloat_FAQs/). At a minimum, any description needs to avoid/counter the questions there.
